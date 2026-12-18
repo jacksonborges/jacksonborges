@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Jackson Borges 👋</h1>
 
-<h3 align="center">.NET Developer | C# • ASP.NET MVC • Entity Framework</h3>
+<h3 align="center">.NET Developer | C# • .NET Core • ASP.NET MVC • Entity Framework</h3>
 
 <p align="center">
   I build practical, scalable solutions for real-world problems,<br>
@@ -22,8 +22,8 @@
 
 <ul>
   <li>🎓 Graduated in <strong>Systems Analysis and Development</strong></li>
-  <li>💼 <strong>.NET Developer</strong> with nearly <strong>3 years of professional experience</strong></li>
-  <li>🧠 Hands-on experience with <strong>C#</strong>, <strong>ASP.NET MVC</strong>, and <strong>Entity Framework</strong></li>
+  <li>💼 <strong>.NET Developer</strong> with <strong>3 years of professional experience</strong></li>
+  <li>🧠 Daily work with <strong>C#</strong> and <strong>.NET Core</strong>, plus <strong>ASP.NET MVC</strong> and <strong>Entity Framework</strong></li>
   <li>🏗️ Interested in <strong>back-end development</strong>, <strong>software architecture</strong>, and <strong>process automation</strong></li>
   <li>🚀 I enjoy turning real-world problems into practical, maintainable, and scalable solutions</li>
   <li>🌱 Always learning and building projects to strengthen my development skills</li>
@@ -63,7 +63,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core" />
   <img src="https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC" />
   <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
