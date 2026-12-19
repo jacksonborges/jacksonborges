@@ -31,7 +31,7 @@
 
 <hr>
 
-<h2>⭐ Featured Project</h2>
+<h2>⭐ Featured Projects</h2>
 
 <h3>🐾 <a href="https://jacksonborges.github.io/meu-bichinho/">Bichinho Peludo Virtual</a></h3>
 
@@ -40,8 +40,6 @@
   Players can care for, customize, and play with their pet, complete missions,
   earn coins, decorate scenarios, visit friends, and follow the pet's growth over time.
 </p>
-
-<p><strong>Highlights</strong></p>
 
 <ul>
   <li>📱 Installable as a <strong>PWA</strong> on mobile devices</li>
@@ -55,6 +53,46 @@
 
 <p>▶️ <strong><a href="https://jacksonborges.github.io/meu-bichinho/">Play the game</a></strong></p>
 
+<h3>☕ Vaquinha do Café</h3>
+
+<p>
+  A monthly coffee fund management app built to replace manual tracking:
+  participants, monthly goals, payment status, and history in one installable PWA,
+  updated in real time for everyone in the group.
+</p>
+
+<ul>
+  <li>💰 Monthly control with <strong>paid / pending / on vacation</strong> status per participant</li>
+  <li>📊 Dashboard with charts, monthly history, and goal progress</li>
+  <li>⚡ <strong>Realtime</strong> updates with Supabase, so every phone sees the same numbers</li>
+  <li>🔐 Admin access with <strong>Supabase Auth</strong> and row-level security (RLS)</li>
+  <li>💬 PIX payment info and a ready-to-send WhatsApp reminder message</li>
+</ul>
+
+<p><strong>Tech stack:</strong> HTML5 • Tailwind CSS • JavaScript • Chart.js • Supabase • GitHub Pages • PWA</p>
+
+<h3>✅ <a href="https://jacksonborges.github.io/tarefas-diarias-pwa/">Tarefas Diárias</a></h3>
+
+<p>
+  A family routine app that turns children's daily tasks into a points game:
+  the child marks each task as done, a parent validates it, and points only
+  count after approval — building habits with a monthly goal and rewards.
+</p>
+
+<ul>
+  <li>🌅 Morning, afternoon, and evening routines with recurring tasks</li>
+  <li>👨‍👩‍👧 Parent validation: approve, return, or cancel a task, with points adjusted automatically</li>
+  <li>🗓️ Calendar stamps, weekly summary, reading timer, and monthly history</li>
+  <li>🎁 Reward shop with a separate balance that never reduces the monthly goal</li>
+  <li>🔑 Child mode protected by PIN, opening straight on the child's screen</li>
+</ul>
+
+<p>
+  Started as <strong>TarefasDiariasPRO</strong> in ASP.NET Core 8 MVC with EF Core and SQL Server,
+  then evolved into an installable PWA.<br>
+  <strong>Tech stack:</strong> C# • ASP.NET Core • EF Core • SQL Server • HTML5 • JavaScript • Supabase • GitHub Pages • PWA
+</p>
+
 <hr>
 
 <h2>🛠️ Tech Stack</h2>
@@ -63,6 +101,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core" />
   <img src="https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC" />
   <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework" />
